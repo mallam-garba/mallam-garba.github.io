@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dr. Mohammed Kabir Garba"
+  search: 
+    location: navbar
+    type: textbox
+  
+  navbar:
+  
+    left:
+      - href: index.qmd
+        text: Home
+      - href: Projects.qmd
+        text: Projects
+      - href: Resume.qmd
+        text: Resume
+    
+    right:
+      - icon: google scholar
+        text: Google Scholar
+        href: https://scholar.google.com/citations?user=gNhzrMEAAAAJ&hl=en
+      - icon: github
+        href: https://github.com/
+      - icon: twitter
+        href: https://twitter.com
+        
+        
+  page-footer: 
+    left: |
+      <span class="faux-block">{{< fa brands creative-commons >}} 2025 MKG</span>
+#     <span class="faux-block"><a href="https://github.com/gbganalyst/gbganalyst.github.io">{{< fa brands github >}} Source Code</a></span>
+    center: |
+     <span class="faux-block">{{< fa brands orcid >}} <strong>ORCID</strong> [0000-0002-9343-1752](https://orcid.org/0000-0003-3974-2733)</span>
+
+    right: |
+      <span class="faux-block"> Built with {{< fa brands r-project >}} and <a href="https://quarto.org/">Quarto</a></span>
+
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: true
+
+# Social Metadata
+#  favicon: images/logo.png
+#  open-graph: 
+#    image: "/images/website_thumbnail.png"
+#    locale: en_US
+# Announcement Bar
+  announcement:
+    icon: megaphone
+    dismissable: true
+    content: "Banner is in progress"
+    type: info
+    position: above-navbar
+
+

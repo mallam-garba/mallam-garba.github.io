@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download current CV\n  \n\n\n  \n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mohammed Kabir Garba",
+    "section": "",
+    "text": "Mohammed Kabir Garba is an Associate Professor in the Department of Statistics, Faculty of Physical Sciences, University of Ilorin, Nigeria. He has about 20 years of teaching, research and administrative experience in universities including American University of Nigeria, Yola.\nHe has served as the Deputy Director, School of Preliminary Studies and Sub-Dean in the Student Affairs Unit, University of Ilorin.\nHis research interests include Time Series & Econometrics, Data Mining, Analysis of Community Health Data, Operations Research, and Statistical Modelling. He has to his credit more than 52 publications covering journal articles, edited conference proceedings and technical reports in reputable outlets nationally and internationally. He has supervised numerous undergraduate projects, 16 master’s dissertations and 3 Ph.D. theses.\nDr. Garba is a member of many professional bodies in Nigeria and overseas. He is currently the National Secretary of the Professional Statisticians’ Society of Nigeria (PSSN) and Fellow, Operations Research Institute (FORI) invested on him by Operations Research Institute for Decision Sciences and Analytics of Nigeria (ORIDSAN).\nHe derives joy in teaching not because of the income but for the outcome. When he sees his students excelling, he feels on top of the world.\n\n\n Back to top"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog\n\n\n Back to top"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Projects.html",
+    "href": "Projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Back to top"
+  }
+]
